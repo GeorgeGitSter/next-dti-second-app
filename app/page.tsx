@@ -1,6 +1,6 @@
 //rfce, rfc, สร้าง component แบบ function ทั่วไป
 //np สร้าง page component
-import MenuBar from "@/components/MenuBar";
+// import MenuBar from "@/components/MenuBar";
 
 export default function Page() {
   return (
